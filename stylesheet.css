@@ -27,19 +27,39 @@
     color: red;
 }
 
-.tzi-avatar-name-box {
-    background-color: #393f3f;
-    font-size: 8pt;
-}
-
-.tzi-avatar-name {
-    font-weight: bold;
+/* Colours follow the shell theme (light or dark) and the accent colour. */
+.tzi-person {
+    margin-bottom: 4px;
 }
 
 .tzi-avatar-main-box {
     border-radius: 35px;
     background-size: contain;
-    margin-bottom: 10px;
+    background-color: rgba(127, 127, 127, 0.15);
+}
+
+.tzi-person:hover .tzi-avatar-main-box {
+    border: 2px solid -st-accent-color;
+}
+
+/* The name, always shown under the photo as a pill. */
+.tzi-avatar-name {
+    font-size: 9pt;
+    font-weight: bold;
+    background-color: rgba(127, 127, 127, 0.2);
+    border-radius: 9px;
+    padding: 1px 7px;
+    margin-top: 5px;
+}
+
+.tzi-person:hover .tzi-avatar-name {
+    background-color: -st-accent-color;
+    color: -st-accent-fg-color;
+}
+
+.tzi-avatar-city {
+    font-size: 8pt;
+    margin-top: 2px;
 }
 
 .tz1-people-box {

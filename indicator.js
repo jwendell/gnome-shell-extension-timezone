@@ -130,8 +130,9 @@ class TimezoneIndicator extends PanelMenu.Button {
 
         let peopleCount = 0;
         const availableHeight = global.screen_height - 250;
-        const avatarWidth = 70;
-        const maxAvatarsColumn = Math.floor(availableHeight / avatarWidth);
+        // Photo (70px), name, city line and spacing.
+        const personHeight = 110;
+        const maxAvatarsColumn = Math.floor(availableHeight / personHeight);
 
         for (const tz of timezones) {
             const tzBox = new St.BoxLayout({vertical: true});
